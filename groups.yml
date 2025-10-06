@@ -1,0 +1,6 @@
+# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+# SPDX-License-Identifier: MIT-0
+
+"TP-Admin":
+  description: "Admin with Full Access"
+  users: ["Adminlayhua"]
